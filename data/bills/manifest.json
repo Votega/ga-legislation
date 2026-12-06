@@ -5,7 +5,7 @@
  "description": "Every bill of the biennium with its sponsors, subjects, status and roll-call votes, plus archived past sessions.",
  "repo": "Votega/ga-legislation",
  "publisher": "VoteGA.org",
- "generatedAt": "2026-11-29T16:26:53.926161+00:00",
+ "generatedAt": "2026-12-06T16:31:44.416223+00:00",
  "updateCadence": "Daily January through April, while the General Assembly sits; weekly otherwise.",
  "schemaVersion": null,
  "rowCount": 5656,
