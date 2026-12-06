@@ -1,7 +1,7 @@
 # Georgia Bills
 
 _Auto-generated from [votega.org](https://votega.org) — do not edit by hand._  
-_Last updated 2026-11-29T16:26:53.926161+00:00 · 5480 bills · 2025-2026 Regular Session._
+_Last updated 2026-12-06T16:31:44.416223+00:00 · 5480 bills · 2025-2026 Regular Session._
 
 > Full data in this session folder: [`bills.json`](bills.json) (richest — sponsors, votes, links) or [`bills.csv`](bills.csv) (one row per bill, for spreadsheets).
 
